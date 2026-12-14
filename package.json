@@ -15,25 +15,25 @@
     "@elysiajs/cookie": "^0.8.0",
     "@elysiajs/jwt": "^1.0.2",
     "@elysiajs/openapi": "^1.4.14",
-    "@sentry/bun": "^10.38.0",
-    "@sentry/react": "^10.38.0",
-    "@types/nodemailer": "^7.0.9",
+    "@sentry/bun": "^11.27.0",
+    "@sentry/react": "^11.27.0",
+    "@types/nodemailer": "^8.0.2",
     "elysia": "^1.0.12",
-    "nodemailer": "^8.0.0",
-    "react": "^18.2.0",
-    "react-dom": "^18.2.0"
+    "nodemailer": "^10.6.6",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
   },
   "devDependencies": {
     "@types/bun": "^1.0.8",
-    "@types/react": "^18.2.43",
-    "@types/react-dom": "^18.2.17",
-    "@vitejs/plugin-react": "^4.2.1",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
     "autoprefixer": "^10.4.16",
     "postcss": "^8.4.32",
     "prettier": "^3.8.1",
-    "tailwindcss": "^3.4.0",
-    "typescript": "^5.3.3",
-    "vite": "^5.0.10",
-    "vite-plugin-pwa": "^0.17.4"
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2",
+    "vite-plugin-pwa": "^2.0.0"
   }
 }
